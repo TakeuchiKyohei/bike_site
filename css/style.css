@@ -1,0 +1,47 @@
+img {
+    max-width: 100%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.header ul{
+    display: flex;
+    padding: 10px 0;
+}
+
+.header li{
+    margin-left: 30px;
+}
+
+.wraper {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 4%;
+    text-align: center;
+}
+
+.site-title {
+    width: 120px;
+    padding: 10px 0;
+    line-height: 1px;
+}
+
+.site-title a{
+    display: block;
+}
+
+.main-img img{
+    margin-bottom: 80px;
+}
+
+.main-img img{
+    width: 100%;
+    max-width: 1920px;
+    height: 600px;
+    object-fit: cover;
+}
